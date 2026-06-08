@@ -579,10 +579,10 @@ Run 'kubectl help' for usage.
 
 Cobra can generate documentation based on subcommands, flags, etc. in the following formats:
 
-- [Markdown](doc/md_docs.md)
-- [ReStructured Text](doc/rest_docs.md)
-- [Man Page](doc/man_docs.md)
-
+- [Markdown](https://github.com/spf13/cobra/blob/main/site/content/docgen/md.md)
+- [ReStructured Text](https://github.com/spf13/cobra/blob/main/site/content/docgen/rest.md)
+- [Man Page](https://github.com/spf13/cobra/blob/main/site/content/docgen/man.md)
+  
 ## Generating bash completions
 
-Cobra can generate a bash-completion file. If you add more information to your command, these completions can be amazingly powerful and flexible.  Read more about it in [Bash Completions](bash_completions.md).
+Cobra can generate a bash-completion file. If you add more information to your command, these completions can be amazingly powerful and flexible.  Read more about it in [Shell Completions](https://cobra.dev/docs/how-to-guides/shell-completion/).
